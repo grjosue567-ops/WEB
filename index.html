@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Caso Ético — Shein</title>
+
+<!-- Fuente moderna y estilo general -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;
+  --bg:#0a0f1f;
+  --card:#111b3a;
+  --accent:#00b4d8;
+  --text:#e0f1ff;
+  --muted:#8ca9d4;
+  --button:#0077ff;
+}
+body{
+  margin:0;
+  padding:2rem;
+  background:linear-gradient(135deg,#000814,#001d3d,#003566);
+  color:var(--text);
+  min-height:100vh;
+  background-attachment:fixed;
+  background-size:cover;
+  overflow-x:hidden;
+}
+main{
+  max-width:900px;
+  margin:auto;
+}
+h1{
+  font-size:1.8rem;
+  color:#90e0ef;
+  text-shadow:0 0 10px rgba(0,200,255,0.5);
+}
+h2{
+  color:#caf0f8;
+  border-left:4px solid var(--accent);
+  padding-left:.6rem;
+}
+.card{
+  background:rgba(17,27,58,0.9);
+  border-radius:16px;
+  padding:1.5rem;
+  margin:1.2rem 0;
+  box-shadow:0 0 25px rgba(0,0,0,0.4), inset 0 0 10px rgba(0,200,255,0.1);
+  backdrop-filter:blur(10px);
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 35px rgba(0,200,255,0.3);
+}
+p,li{font-size:1rem;line-height:1.6}
+.row{
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  margin-top:1rem;
+}
+button{
+  background:linear-gradient(90deg,#0077ff,#00b4d8);
+  border:0;
+  padding:.7rem 1.2rem;
+  border-radius:10px;
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+  box-shadow:0 0 10px rgba(0,183,255,0.4);
+  transition:all 0.25s ease;
+}
+button:hover{
+  transform:scale(1.07);
+  box-shadow:0 0 20px rgba(0,200,255,0.6);
+}
+.muted{
+  color:var(--muted);
+  font-size:.95rem;
+}
+.hidden{display:none;}
+a{
+  color:#00eaff;
+  text-decoration:none;
+}
+a:hover{text-decoration:underline;}
+img.banner{
+  width:100%;
+  border-radius:14px;
+  margin-bottom:1rem;
+  box-shadow:0 0 20px rgba(0,200,255,0.3);
+  opacity:0.95;
+  transition:opacity 0.3s;
+}
+img.banner:hover{opacity:1;}
+ul,ol{margin-left:1.3rem}
+.author{
+  font-size:1rem;
+  color:#a5c8ff;
+  margin-top:0.4rem;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<section class="card" aria-labelledby="title">
+  <img class="banner" src="">
+  <h1 id="title">🛍️ Caso Ético Real: Shein — Tienda online de ropa</h1>
+  <p class="author"><strong>Autor:</strong> Josue Godinez Rojas</p>
+  <p class="muted">Actividad individual — Administración de Empresas de Software</p>
+  <div class="row">
+    <button id="show-case">Ver caso</button>
+    <button id="show-dilemmas">Ver dilemas</button>
+    <button id="show-solutions">Ver soluciones</button>
+    <button id="toggle-privacy">Simular consentimiento (OFF)</button>
+  </div>
+</section>
+
+<section id="case" class="card hidden">
+  <img class="banner" src="data:image/jpeg;base64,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">
+  <h2>Descripción del caso</h2>
+  <p><strong>Shein</strong> es una empresa china de comercio electrónico que vende ropa a nivel mundial a precios muy bajos. Su plataforma utiliza inteligencia artificial para predecir tendencias y recomendar productos según el comportamiento de los usuarios.</p>
+  <p>Sin embargo, ha sido criticada por su manejo de datos personales, sus prácticas laborales y su impacto ambiental. La empresa recopila grandes cantidades de información de los usuarios (ubicación, historial de compras y preferencias), sin ofrecer suficiente claridad sobre cómo se usa.</p>
+</section>
+
+<section id="dilemmas" class="card hidden">
+  <img class="banner" src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/4ATKX6N4MRGNZGDREGILYBADJM.jpg">
+  <h2>Dilemas éticos identificados</h2>
+  <ol>
+    <li><strong>Privacidad y uso de datos personales sin consentimiento claro:</strong> se ha señalado que Shein recopila datos sensibles de los usuarios sin una comunicación transparente ni opciones claras para rechazar el uso de su información.</li>
+    <li><strong>Condiciones laborales poco éticas:</strong> investigaciones de medios como <em>BBC</em> y <em>The Guardian</em> revelaron que trabajadores en fábricas subcontratadas laboran más de 12 horas diarias por salarios bajos, lo que genera cuestionamientos sobre derechos humanos.</li>
+    <li><strong>Impacto ambiental y consumo excesivo:</strong> el modelo de “moda rápida” o <em>fast fashion</em> de Shein promueve el consumo constante de ropa barata, generando toneladas de desechos textiles y contaminación por producción intensiva.</li>
+  </ol>
+</section>
+
+<section id="solutions" class="card hidden">
+  <img class="banner" src="https://blog.socialab.com/wp-content/uploads/2019/02/innovacion-social-resolucion-de-problemas.jpg">
+  <h2>Soluciones propuestas</h2>
+  <ul>
+    <li><strong>Transparencia y privacidad:</strong> informar con claridad qué datos se recopilan y permitir al usuario decidir qué compartir. Cumplir con normativas internacionales de protección de datos como el RGPD o la Ley Federal de Protección de Datos Personales.</li>
+    <li><strong>Mejora de condiciones laborales:</strong> implementar auditorías independientes, garantizar jornadas laborales razonables y salarios justos para los empleados y proveedores.</li>
+    <li><strong>Sostenibilidad ambiental:</strong> reducir la producción excesiva, usar materiales reciclados y fomentar la reutilización o reciclaje de prendas mediante campañas de consumo responsable.</li>
+  </ul>
+</section>
+
+<section id="reflection" class="card hidden">
+  <img class="banner" src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=60" alt="Reflexión ética">
+  <h2>Reflexión</h2>
+  <p>El caso de Shein demuestra que el éxito comercial no debe lograrse a costa de la ética. Las empresas tecnológicas y de comercio electrónico tienen la responsabilidad de proteger la privacidad, respetar a los trabajadores y cuidar el medio ambiente. Ser ético en el desarrollo de software y en la gestión de una tienda online implica diseñar con responsabilidad, transparencia y empatía hacia las personas y el entorno.</p>
+</section>
+
+<script>
+const sections = {
+  case: document.getElementById('case'),
+  dilemmas: document.getElementById('dilemmas'),
+  solutions: document.getElementById('solutions'),
+  reflection: document.getElementById('reflection')
+};
+function hideAll(){Object.values(sections).forEach(s=>s.classList.add('hidden'))}
+document.getElementById('show-case').onclick=()=>{hideAll();sections.case.classList.remove('hidden')}
+document.getElementById('show-dilemmas').onclick=()=>{hideAll();sections.dilemmas.classList.remove('hidden')}
+document.getElementById('show-solutions').onclick=()=>{hideAll();sections.solutions.classList.remove('hidden')}
+
+// Simulación de botón de privacidad
+const privacyBtn=document.getElementById('toggle-privacy');
+let consent=false;
+privacyBtn.onclick=()=>{
+  consent=!consent;
+  privacyBtn.textContent=`Simular consentimiento (${consent?'ON':'OFF'})`;
+  privacyBtn.style.background=consent?'linear-gradient(90deg,#22c55e,#15803d)':'linear-gradient(90deg,#0077ff,#00b4d8)';
+};
+</script>
+
+</main>
+</body>
+</html>
